@@ -11,19 +11,13 @@
 
   <br><br>
 
-  <a href="https://www.linkedin.com/in/jiss-abraham-1b7b701a3"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" height="46" alt="LinkedIn"/></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://kaggle.com/jissxabraham"><img src="https://cdn.simpleicons.org/kaggle/20BEFF" height="46" alt="Kaggle"/></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.behance.net/jissabraham35"><img src="https://cdn.simpleicons.org/behance/1769FF" height="46" alt="Behance"/></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://medium.com/@jissabrahm35"><img src="https://cdn.simpleicons.org/medium/8b949e" height="46" alt="Medium"/></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://stackoverflow.com/users/20248837/jiss-abraham"><img src="https://cdn.simpleicons.org/stackoverflow/F58025" height="46" alt="Stack Overflow"/></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://instagram.com/jiss_abrahm"><img src="https://cdn.simpleicons.org/instagram/E4405F" height="46" alt="Instagram"/></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="mailto:jissabraham35@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" height="46" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/jiss-abraham-1b7b701a3"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://kaggle.com/jissxabraham"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
+<a href="https://www.behance.net/jissabraham35"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
+<a href="https://medium.com/@jissabrahm35"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+<a href="https://stackoverflow.com/users/20248837/jiss-abraham"><img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
+<a href="https://instagram.com/jiss_abrahm"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="mailto:jissabraham35@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
   <br><br>
 
