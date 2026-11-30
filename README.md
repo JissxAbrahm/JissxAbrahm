@@ -36,31 +36,7 @@
 
 <br>
 
-## 🔭 Currently Working On
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Data_Analytics-0e75b6?style=for-the-badge&logo=pandas&logoColor=white" height="40"/>
-  <img src="https://img.shields.io/badge/AI-8957E5?style=for-the-badge" height="40"/>
-  <img src="https://img.shields.io/badge/Computer_Vision-0e75b6?style=for-the-badge&logo=opencv&logoColor=white" height="40"/>
-  <img src="https://img.shields.io/badge/Smart_Agriculture-2EA043?style=for-the-badge" height="40"/>
-  <img src="https://img.shields.io/badge/Databases-E48E00?style=for-the-badge&logo=mysql&logoColor=white" height="40"/>
-</p>
-
-<br>
-
-## 📚 Currently Learning
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="40"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" height="40"/>
-  <img src="https://img.shields.io/badge/Web_Development-E34F26?style=for-the-badge&logo=html5&logoColor=white" height="40"/>
-  <img src="https://img.shields.io/badge/Embedded_Systems-E7352C?style=for-the-badge&logo=espressif&logoColor=white" height="40"/>
-  <img src="https://img.shields.io/badge/UI%2FUX_Design-F24E1E?style=for-the-badge&logo=figma&logoColor=white" height="40"/>
-</p>
-
-</div>
-
----
+--
 
 ## 🚀 Featured Project
 
