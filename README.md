@@ -18,7 +18,7 @@
 <a href="https://stackoverflow.com/users/20248837/jiss-abraham"><img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
 <a href="https://instagram.com/jiss_abrahm"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 <a href="mailto:jissabraham35@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-
+  <img src="./assets/line.svg" width="100%" alt="Jiss Abraham - Computer Science · Data Analytics"/>
   <br><br>
 
   <img src="https://komarev.com/ghpvc/?username=JissxAbrahm&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" height="32" alt="Profile views"/>
